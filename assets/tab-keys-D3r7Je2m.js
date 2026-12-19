@@ -1,0 +1,1 @@
+function e(e){let t=[...e.currentTarget.parentElement?.querySelectorAll(`[role="tab"]`)??[]],n=t.indexOf(e.currentTarget),r=t.length-1,i;switch(e.key){case`ArrowLeft`:i=t[n===0?r:n-1];break;case`ArrowRight`:i=t[n===r?0:n+1];break;case`Home`:i=t[0];break;case`End`:i=t[r]}i&&(e.preventDefault(),i.focus(),i.click())}export{e as t};
